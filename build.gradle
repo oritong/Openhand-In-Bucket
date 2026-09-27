@@ -6,7 +6,7 @@ plugins {
     id 'org.spongepowered.mixin' version '0.7-SNAPSHOT'
 }
 
-version = '1.0.2'
+version = '1.0.3'
 group = 'com.oritong.openhand_in_bucket'
 
 base {
@@ -58,7 +58,7 @@ dependencies {
 processResources {
     def replaceProperties = [
         mod_id: 'openhand_in_bucket',
-        mod_name: '\u624b\u6301\u65e0\u5e95\u6876',
+        mod_name: 'Openhand in Bucket',
         mod_version: project.version
     ]
 
