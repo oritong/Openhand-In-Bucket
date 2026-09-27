@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.oritong.openhand_in_bucket.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ExtrapolatedBucketFluidHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1,
+    "maxShiftBy": 5
+  }
+}

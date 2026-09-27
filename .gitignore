@@ -1,0 +1,14 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+artwork/__pycache__/
+
+# Local IDE and OS files
+.classpath
+.project
+.settings/
+Thumbs.db
+Desktop.ini
